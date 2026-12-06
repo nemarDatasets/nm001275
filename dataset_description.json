@@ -1,0 +1,32 @@
+{
+  "Name": "Mobile Brain-Body Imaging (MoBI) dual-tasking datasets (response inhibition while walking): Young adults",
+  "Version": "1.0.0",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Eleni Patelaki",
+    "John J. Foxe",
+    "Emma P. Mantel",
+    "George Kassis",
+    "Edward G. Freedman"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5061/dryad.mgqnk9947",
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.mgqnk9947"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.mgqnk9947",
+    "https://doi.org/10.1016/j.neuroimage.2023.120098",
+    "https://doi.org/10.5061/dryad.xsj3tx9nb",
+    "https://github.com/CNL-R"
+  ],
+  "EthicsApprovals": [
+    "All participants provided written informed consent, reported no diagnosed neurological disorders, no recent head injuries, and normal or corrected-to-normal vision. The Institutional Review Board of the University of Rochester approved the experimental procedures (STUDY00001952). All procedures were compliant with the principles laid out in the Declaration of Helsinki for the responsible conduct of research. Participants were paid the lab-standard hourly rate for time spent in the lab."
+  ],
+  "Funding": [
+    "NICHD 3P50HD103536-05S1"
+  ]
+}

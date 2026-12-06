@@ -1,0 +1,30 @@
+{
+  "onset": {
+    "Description": "Event onset relative to start of recording.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration exported from EEGLAB EEG.event structure.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Normalized high-level event category derived from upstream EEGLAB event labels.",
+    "Levels": {
+      "boundary": "EEGLAB boundary marker indicating a recording break or merged scenario segment.",
+      "presentation_pause": "Neurobehavioral Systems Presentation manual pause marker transmitted via LSL.",
+      "presentation_picture": "Neurobehavioral Systems Presentation Picture event transmitted via LSL (countdown, pic_display, fixation_cross_resp, or fixation_cross_no_resp).",
+      "presentation_quit": "Neurobehavioral Systems Presentation manual termination marker transmitted via LSL.",
+      "presentation_response": "Neurobehavioral Systems Presentation Response event transmitted via LSL (participant controller button press '1' or experimenter block advance '2').",
+      "presentation_resume": "Neurobehavioral Systems Presentation manual resume marker transmitted via LSL.",
+      "presentation_text_input": "Neurobehavioral Systems Presentation block-transition text input wait marker transmitted via LSL.",
+      "sitting_trial_event": "Trial-level behavioral classification event recorded during sitting Go/NoGo blocks (e.g., sitting_hit_positive, sitting_corrRej_neutral, with optional sequence history suffix).",
+      "walking_trial_event": "Trial-level behavioral classification event recorded during treadmill walking Go/NoGo blocks (e.g., walking_hit_neutral, walking_corrRej_positive, with optional sequence history suffix)."
+    }
+  },
+  "value": {
+    "Description": "Exact verbatim upstream EEGLAB EEG.event.type label preserved without alteration: Presentation XML LSL <pevent> strings, 'boundary', or fused Go/NoGo condition codes (e.g., sitting_hit_positive, walking_corrRej_neutral) documented in the source Dryad README."
+  },
+  "sample": {
+    "Description": "Zero-based EEG sample index at 2048 Hz."
+  }
+}

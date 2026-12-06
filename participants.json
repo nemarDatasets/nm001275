@@ -1,0 +1,27 @@
+{
+  "participant_id": {
+    "Description": "Unique 9-digit study participant identifier prefixed with sub- (from Young Adults sheet of upstream metadata.xlsx)."
+  },
+  "age": {
+    "Description": "Participant age at the time of recording.",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Self-reported biological sex.",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "dominant_hand": {
+    "Description": "Participant dominant hand used for game-controller responses.",
+    "Levels": {
+      "L": "Left",
+      "R": "Right"
+    }
+  },
+  "treadmill_speed_mph": {
+    "Description": "Participant-selected brisk treadmill walking speed.",
+    "Units": "miles/hour"
+  }
+}

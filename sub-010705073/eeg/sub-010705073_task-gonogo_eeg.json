@@ -1,0 +1,19 @@
+{
+  "TaskName": "gonogo",
+  "TaskDescription": "Dual-task 1-back visual Go/NoGo response inhibition paradigm using IAPS picture stimuli during sitting and brisk treadmill walking blocks (67 ms stimulus duration, 1017 ms SOA, synchronized via LSL with Presentation triggers and 64-channel BioSemi ActiveTwo EEG).",
+  "Manufacturer": "BioSemi",
+  "ManufacturersModelName": "ActiveTwo",
+  "CapManufacturersModelName": "BioSemi 64-channel ABC layout (A1-A32, B1-B32)",
+  "PowerLineFrequency": 60.0,
+  "SamplingFrequency": 2048.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 3407.096191,
+  "RecordingType": "continuous",
+  "EEGReference": "BioSemi ActiveTwo CMS/DRL common-mode reference (EEG.ref='common' in raw EEGLAB header)",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}
