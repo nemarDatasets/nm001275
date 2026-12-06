@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mobile Brain-Body Imaging (MoBI) dual-tasking datasets (response inhibition while walking): Young adults",
-  "description": "Raw 64-channel BioSemi ActiveTwo Mobile Brain-Body Imaging (MoBI) EEG recorded at 2048 Hz from 34 young adults performing a 1-back visual Go/NoGo response inhibition task while sitting and while walking on a treadmill. The dataset comprises about 31.7 hours of continuous EEGLAB recordings and supports investigation of cognitive control and neural resource allocation under dual-task walking conditions.",
-  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz while participants performed a 1-back visual Go/NoGo response inhibition task in sitting and treadmill-walking conditions. Recordings are stored as continuous EEGLAB .set/.fdt files, with the raw sample binaries preserved unchanged.",
+  "description": "Raw 64-channel BioSemi ActiveTwo Mobile Brain-Body Imaging (MoBI) EEG recordings from 34 young adults performing a 1-back visual Go/NoGo response inhibition task while sitting and while walking on a treadmill. The dataset supports study of cortical dynamics of response inhibition under dual-tasking (cognitive-motor) conditions. Data are curated in BIDS from a Dryad deposit and include continuous EEGLAB recordings totaling about 31.7 hours.",
+  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz (CMS/DRL reference) while participants performed a 1-back visual Go/NoGo response inhibition task during sitting and treadmill walking. Recordings are stored as continuous EEGLAB .set/.fdt files, with identifying header information scrubbed.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,17 +37,15 @@
       "term": "Go/NoGo task"
     },
     {
-      "term": "dual-task walking"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
       "term": "Walking",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+    },
+    {
+      "term": "dual-tasking"
+    },
+    {
+      "term": "young adults"
     }
   ],
   "related_identifiers": [
@@ -75,6 +73,16 @@
       "identifier": "https://nemar.org/dataset/nm001275",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5061/dryad.n2z34tn3d",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1093/cercor/bhac227",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -99,5 +107,5 @@
     ".set",
     ".tsv"
   ],
-  "source_hash": "9a7d62b2cbfce4b2fd45c4195254f6c64e0a9c124bb7978e29e01f5b8067a073"
+  "source_hash": "575accfab59a39b7f732058f1a4a0000068afff38bd370a4cae769a180ea96a3"
 }
