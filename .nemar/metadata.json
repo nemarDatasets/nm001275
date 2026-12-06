@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Mobile Brain-Body Imaging (MoBI) dual-tasking datasets (response inhibition while walking): Young adults",
-  "description": "Raw 64-channel BioSemi ActiveTwo Mobile Brain-Body Imaging (MoBI) EEG recordings from 34 young adults performing a 1-back visual Go/NoGo response inhibition task while seated and while walking on a treadmill. The dataset totals about 31.7 hours of continuous EEGLAB recordings, and it supports investigation of cognitive control and neural resource reallocation under dual-task walking conditions.",
-  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz (CMS/DRL reference) while participants performed a 1-back visual Go/NoGo response inhibition task during sitting and treadmill walking. Recordings are stored as EEGLAB .set/.fdt files, with identifying header fields scrubbed.",
+  "description": "Raw 64-channel BioSemi EEG recordings from 34 young adults performing a 1-back visual Go/NoGo response inhibition task while seated and while walking on a treadmill, collected with a Mobile Brain-Body Imaging (MoBI) approach. The dataset supports investigation of cognitive control and neural resource allocation under dual-task walking conditions. It is a curated BIDS version of a Dryad deposit and includes automated signal and header quality-control reports.",
+  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz (CMS/DRL common-mode reference) while participants performed a 1-back visual Go/NoGo response inhibition task during sitting and treadmill walking. Recordings are stored as continuous EEGLAB .set/.fdt files.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,23 +31,27 @@
       "term": "Mobile Brain-Body Imaging"
     },
     {
-      "term": "response inhibition"
+      "term": "dual-task walking"
     },
     {
-      "term": "dual-task walking"
+      "term": "response inhibition"
     },
     {
       "term": "Go/NoGo task"
     },
     {
+      "term": "cognitive control"
+    },
+    {
+      "term": "young adults"
+    },
+    {
+      "term": "treadmill"
+    },
+    {
       "term": "Walking",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
-    },
-    {
-      "term": "Cognition",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003071"
     }
   ],
   "related_identifiers": [
@@ -107,7 +111,8 @@
     ".json",
     ".md",
     ".set",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "04ef3425a70f05907a8216ed219308e15faead3ef1e3e7c35eeaeb6b41e81aeb"
+  "source_hash": "01e66f4a7994f49a3ea22f048ee8fb023f77f8f22f373e391586372596dc4d93"
 }
