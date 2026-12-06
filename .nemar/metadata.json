@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Mobile Brain-Body Imaging (MoBI) dual-tasking datasets (response inhibition while walking): Young adults",
-  "description": "Raw 64-channel BioSemi ActiveTwo Mobile Brain-Body Imaging (MoBI) EEG recordings from 34 young adults performing a 1-back visual Go/NoGo response inhibition task while sitting and while walking on a treadmill. The dataset supports study of cortical dynamics of response inhibition under dual-tasking (cognitive-motor) conditions. Data are curated in BIDS from a Dryad deposit and include continuous EEGLAB recordings totaling about 31.7 hours.",
-  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz (CMS/DRL reference) while participants performed a 1-back visual Go/NoGo response inhibition task during sitting and treadmill walking. Recordings are stored as continuous EEGLAB .set/.fdt files, with identifying header information scrubbed.",
+  "description": "Raw 64-channel BioSemi ActiveTwo Mobile Brain-Body Imaging (MoBI) EEG recordings from 34 young adults performing a 1-back visual Go/NoGo response inhibition task while seated and while walking on a treadmill. The dataset totals about 31.7 hours of continuous EEGLAB recordings, and it supports investigation of cognitive control and neural resource reallocation under dual-task walking conditions.",
+  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz (CMS/DRL reference) while participants performed a 1-back visual Go/NoGo response inhibition task during sitting and treadmill walking. Recordings are stored as EEGLAB .set/.fdt files, with identifying header fields scrubbed.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,6 +34,9 @@
       "term": "response inhibition"
     },
     {
+      "term": "dual-task walking"
+    },
+    {
       "term": "Go/NoGo task"
     },
     {
@@ -42,10 +45,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     },
     {
-      "term": "dual-tasking"
-    },
-    {
-      "term": "young adults"
+      "term": "Cognition",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003071"
     }
   ],
   "related_identifiers": [
@@ -57,7 +59,7 @@
     {
       "identifier": "10.1016/j.neuroimage.2023.120098",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.5061/dryad.xsj3tx9nb",
@@ -82,7 +84,7 @@
     {
       "identifier": "10.1093/cercor/bhac227",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
@@ -107,5 +109,5 @@
     ".set",
     ".tsv"
   ],
-  "source_hash": "575accfab59a39b7f732058f1a4a0000068afff38bd370a4cae769a180ea96a3"
+  "source_hash": "04ef3425a70f05907a8216ed219308e15faead3ef1e3e7c35eeaeb6b41e81aeb"
 }
