@@ -1,0 +1,102 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Eleni Patelaki": {
+      "orcid": "0000-0001-7036-3876"
+    },
+    "John J. Foxe": {
+      "orcid": "0000-0002-4300-3098"
+    },
+    "Emma P. Mantel": {
+      "orcid": "0000-0002-3147-4829"
+    },
+    "George Kassis": {
+      "orcid": "0000-0002-8568-7205"
+    },
+    "Edward G. Freedman": {
+      "orcid": "0000-0001-8570-6325"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.mgqnk9947",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neuroimage.2023.120098",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5061/dryad.xsj3tx9nb",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001275",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001275",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "NICHD",
+      "award_number": "3P50HD103536-05S1"
+    }
+  ],
+  "title": "Mobile Brain-Body Imaging (MoBI) dual-tasking datasets (response inhibition while walking): Young adults",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "57.72 GB (70 files)"
+  ],
+  "formats": [
+    ".fdt",
+    ".html",
+    ".json",
+    ".md",
+    ".set",
+    ".tsv"
+  ],
+  "description": "Raw 64-channel BioSemi ActiveTwo mobile brain-body imaging (MoBI) EEG recordings from 34 young adults performing a 1-back visual Go/NoGo response inhibition task while sitting and walking on a treadmill. The dataset supports investigation of cognitive control and neural resource allocation under dual-task walking conditions. It is a BIDS-curated version of the young-adult cohort deposited on Dryad.",
+  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz (CMS/DRL reference) while participants performed a 1-back visual Go/NoGo response inhibition task during sitting and treadmill walking. Recordings are stored as continuous EEGLAB .set/.fdt files, totaling about 31.7 hours across 34 participants.",
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Mobile Brain-Body Imaging"
+    },
+    {
+      "term": "response inhibition"
+    },
+    {
+      "term": "Go/NoGo task"
+    },
+    {
+      "term": "dual-task walking"
+    },
+    {
+      "term": "cognitive control"
+    },
+    {
+      "term": "young adults"
+    }
+  ],
+  "source_hash": "4ab8b8f27ec6cd143b035d1e737e45c55935fa6b05705d710445077dc3b5de0f"
+}
