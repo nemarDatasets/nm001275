@@ -1,2 +1,5 @@
+1.0.1 2026-12-06
+  - Added SourceDatasets[0].Version="6" (Dryad version converted) in dataset_description.json.
+
 1.0.0 2026-12-06
   - Initial clean BIDS release of Dryad 10.5061/dryad.mgqnk9947 (34 young adult MoBI EEGLAB recordings, 31.7434 h, CC0-1.0).
