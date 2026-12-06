@@ -1,3 +1,6 @@
+1.0.2 2026-12-06
+  - Documented companion cohort overlap (7/34 in doi:10.5061/dryad.n2z34tn3d / nm001292, 26/34 in doi:10.1093/cercor/bhac227) and derivatives/neuralreport/ QC summary in README.
+
 1.0.1 2026-12-06
   - Added SourceDatasets[0].Version="6" (Dryad version converted) in dataset_description.json.
 

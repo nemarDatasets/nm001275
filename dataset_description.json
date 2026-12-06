@@ -1,6 +1,6 @@
 {
   "Name": "Mobile Brain-Body Imaging (MoBI) dual-tasking datasets (response inhibition while walking): Young adults",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",

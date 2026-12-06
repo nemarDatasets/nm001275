@@ -5,7 +5,8 @@ Raw 64-channel BioSemi ActiveTwo (`2048 Hz`) Mobile Brain-Body Imaging (MoBI) EE
 ## Scope & Provenance
 - **34 participants** (`sub-010705001`..`sub-010705102`, **31.7434 hours** total across 34 continuous `.set`/`.fdt` EEGLAB recordings).
 - Raw `.fdt` sample binaries (`EEGstruct_Raw/*.fdt`) are preserved bit-identically (`64` BioSemi A1-A32 / B1-B32 channels, `2048 Hz`, `60 Hz` US mains, `CMS/DRL` common-mode reference).
-- Associated older-adult cohort is deposited upstream at Dryad `doi:10.5061/dryad.xsj3tx9nb`; synchronized motion capture (`LSLData/*.mat`) and raw Presentation text logs remain upstream at `doi:10.5061/dryad.mgqnk9947`.
+- Associated older-adult cohort is deposited upstream at Dryad `doi:10.5061/dryad.xsj3tx9nb`; 7 of the 34 young adults (`sub-010705001`, `sub-010705002`, `sub-010705004`, `sub-010705005`, `sub-010705020`, `sub-010705039`, `sub-010705041`) also completed the companion 2-back record (`doi:10.5061/dryad.n2z34tn3d` / `nm001292`), and 26 of the 34 are analyzed in Patelaki et al. (`doi:10.1093/cercor/bhac227`). Synchronized motion capture (`LSLData/*.mat`) and raw Presentation text logs remain upstream at `doi:10.5061/dryad.mgqnk9947`.
+- Automated signal/header QC summary and sanitized SVG report are included under `derivatives/neuralreport/`.
 
 ## De-identification
 - Scrubbed local Windows workstation paths (`EEG.filepath`, `EEG.etc.desc.location_measurement.locationfile`) and acquisition host/network identifiers (`EEG.etc.info.{hostname,source_id,uid,v4address,v6address}`) from `.set` MAT headers while leaving raw `.fdt` sample data untouched.
